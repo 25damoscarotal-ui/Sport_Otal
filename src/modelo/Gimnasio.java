@@ -1,5 +1,5 @@
 package modelo;
 
-public interface Gimnasio {
+public class Gimnasio {
 
 }
