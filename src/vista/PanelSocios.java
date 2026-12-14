@@ -47,6 +47,7 @@ public class PanelSocios extends JPanel {
 		add(crearBotones(), BorderLayout.SOUTH);
 
 		tabla.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
+		
 		tabla.getSelectionModel().addListSelectionListener(e -> cargarSeleccionado());
 	}
 
