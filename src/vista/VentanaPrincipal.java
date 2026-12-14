@@ -11,7 +11,7 @@ public class VentanaPrincipal extends JFrame {
     public VentanaPrincipal() {
         // Configuración de la ventana
         setTitle("SportOtal");
-        setSize(800, 500);
+        setSize(1000, 700);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         

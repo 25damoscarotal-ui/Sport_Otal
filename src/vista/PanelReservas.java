@@ -49,7 +49,7 @@ public class PanelReservas extends JPanel {
 		// Arriba: catálogo
 		JScrollPane scrollCatalogo = new JScrollPane(tablaCatalogo);
 		scrollCatalogo.setBorder(BorderFactory.createTitledBorder("Catálogo de actividades"));
-		scrollCatalogo.setPreferredSize(new Dimension(100, 160));
+		scrollCatalogo.setPreferredSize(new Dimension(100, 120));
 		add(scrollCatalogo, BorderLayout.NORTH);
 
 		// Centro: formulario arriba y tabla de reservas debajo
