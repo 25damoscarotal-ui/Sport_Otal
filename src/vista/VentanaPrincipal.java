@@ -15,12 +15,12 @@ public class VentanaPrincipal extends JFrame {
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         
-        Gimnasio gimnasio = new Gimnasio();
+        Gimnasio gym = new Gimnasio();
         JTabbedPane pestanas = new JTabbedPane();
-        pestanas.addTab("Socios", new PanelSocios(gimnasio));
-        pestanas.addTab("Reservas", new PanelReservas(gimnasio));
-        pestanas.addTab("Gráficas", new PanelGraficas(gimnasio));
-        pestanas.addTab("Ocupación", new PanelOcupacion(gimnasio));
+        pestanas.addTab("Socios", new PanelSocios(gym));
+        pestanas.addTab("Reservas", new PanelReservas(gym));
+        pestanas.addTab("Gráficas", new PanelGraficas(gym));
+        pestanas.addTab("Ocupación", new PanelOcupacion(gym));
 
         add(pestanas);
     }
